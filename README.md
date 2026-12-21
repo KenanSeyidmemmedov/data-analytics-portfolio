@@ -39,3 +39,13 @@ From the script directory: `sqlite3 :memory: < retail_analysis.sql` (SQLite 3.25
 [Download the workbook](retail-kpi-demo.xlsx)
 
 A six-month synthetic sales dataset with formula-based profit, profit margin, month-over-month revenue change and a revenue trend chart. Open in Excel to explore or replace the sample inputs; this is illustrative data, not the UCI dataset.
+
+## Python: retail sales summary
+
+[View the Python script](retail_summary.py)
+
+A standard-library example that validates synthetic or CSV transactions and summarizes positive sales revenue by month and product. Invalid rows, non-positive quantities or prices, and returns are skipped and counted. Revenue is gross, not net; the sample has no specified currency.
+
+Run `python retail_summary.py` for the built-in sample, or `python retail_summary.py sales.csv` for a UTF-8 CSV with columns `date,product,quantity,unit_price`. Dates use YYYY-MM-DD; quantity is a whole number.
+
+The built-in sample produces monthly revenue of 40, 70 and 60, product revenue of 90 for Mug and 80 for Bag, and one skipped row. These are illustrative values.
