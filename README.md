@@ -33,3 +33,9 @@ A self-contained analysis using a small synthetic retail dataset. It demonstrate
 Run the script in SQLite to create the sample tables and execute the analysis queries. It was tested with Python's sqlite3 module.
 
 From the script directory: `sqlite3 :memory: < retail_analysis.sql` (SQLite 3.25+). Refunds are assumed to be complete and in the order month; cancelled lines are excluded. Repeat customers have completed activity in an earlier month.
+
+## Excel: retail KPI demo
+
+[Download the workbook](retail-kpi-demo.xlsx)
+
+A six-month synthetic sales dataset with formula-based profit, profit margin, month-over-month revenue change and a revenue trend chart. Open in Excel to explore or replace the sample inputs; this is illustrative data, not the UCI dataset.
