@@ -1,0 +1,25 @@
+# Data Analytics Portfolio
+
+## Online Retail | Sales Performance
+
+A Power BI report exploring transaction value, units sold, country distribution and monthly sales using the UCI Online Retail dataset.
+
+![Online Retail sales dashboard](online-retail-dashboard.png)
+
+### Data and method
+
+The source contains 541,909 transaction rows from December 2010 to December 2011. The analysis keeps rows with positive quantity and unit price (530,104 rows), retaining invoice date, country, quantity and unit price.
+
+Gross sales is quantity multiplied by unit price. The report sums gross sales and units, compares countries and plots gross sales by month. Returns and non-positive prices are excluded, so gross sales is not net revenue.
+
+### What the snapshot shows
+
+The filtered data totals approximately GBP 10.67 million in gross sales and 6 million units. The United Kingdom dominates the country comparison, and monthly sales rise sharply towards November 2011. December 2011 is a partial month and should not be compared as a full month.
+
+### Reproduce
+
+Download the source workbook from the dataset page below. In Power BI, import it, filter quantity and unit price to positive values, calculate gross sales as quantity times unit price, then aggregate by country and invoice month. This repository contains a static preview, not the interactive PBIX or raw workbook.
+
+### Source and attribution
+
+Chen, D. (2015). [Online Retail](https://archive.ics.uci.edu/dataset/352/online+retail). UCI Machine Learning Repository. DOI: [10.24432/C5BW33](https://doi.org/10.24432/C5BW33). Dataset licence: CC BY 4.0.
