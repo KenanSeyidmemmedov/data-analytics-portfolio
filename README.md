@@ -23,3 +23,13 @@ Download the source workbook from the dataset page below. In Power BI, import it
 ### Source and attribution
 
 Chen, D. (2015). [Online Retail](https://archive.ics.uci.edu/dataset/352/online+retail). UCI Machine Learning Repository. DOI: [10.24432/C5BW33](https://doi.org/10.24432/C5BW33). Dataset licence: CC BY 4.0.
+
+## SQL: retail sales analysis
+
+[View the SQLite script](sql-retail/retail_analysis.sql)
+
+A self-contained analysis using a small synthetic retail dataset. It demonstrates monthly sales trends, repeat customer counts and product-level net sales using SQL aggregation and common table expressions. The sample is illustrative, not the UCI dataset used in the dashboard.
+
+Run the script in SQLite to create the sample tables and execute the analysis queries. It was tested with Python's sqlite3 module.
+
+From the script directory: `sqlite3 :memory: < retail_analysis.sql` (SQLite 3.25+). Refunds are assumed to be complete and in the order month; cancelled lines are excluded. Repeat customers have completed activity in an earlier month.
